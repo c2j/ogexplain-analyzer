@@ -1,0 +1,86 @@
+title: ogexplain-analyzer
+baseURL: https://c2j.github.io/ogexplain-analyzer/
+defaultContentLanguage: en
+enableGitInfo: true
+enableRobotsTXT: true
+timeZone: UTC
+
+languages:
+  en:
+    label: English
+    locale: en-US
+    weight: 1
+    title: ogexplain-analyzer
+    params:
+      description: OpenGauss/GaussDB EXPLAIN plan parser and performance diagnostics with closed-loop SQL optimization.
+    menus:
+      main:
+        - identifier: docs
+          name: Docs
+          pageRef: /docs
+          weight: 10
+        - identifier: releases
+          name: Releases
+          pageRef: /release
+          weight: 20
+        - identifier: offline-docs
+          name: Offline docs
+          url: https://c2j.github.io/ogexplain-analyzer/ogexplain-analyzer-docs-offline.zip
+          weight: 30
+  zh:
+    label: 简体中文
+    locale: zh-CN
+    weight: 2
+    title: ogexplain-analyzer
+    hasCJKLanguage: true
+    params:
+      description: OpenGauss/GaussDB 执行计划解析与性能诊断工具，内置闭环 SQL 优化。
+      time_format_default: 2006年1月2日
+      time_format_blog: 2006年1月2日
+    menus:
+      main:
+        - identifier: docs
+          name: 文档
+          pageRef: /docs
+          weight: 10
+        - identifier: releases
+          name: 版本
+          pageRef: /release
+          weight: 20
+        - identifier: offline-docs
+          name: 离线包
+          url: https://c2j.github.io/ogexplain-analyzer/ogexplain-analyzer-docs-offline.zip
+          weight: 30
+
+markup:
+  goldmark:
+    renderer:
+      unsafe: false
+    parser:
+      attribute:
+        block: true
+      wrapStandAloneImageWithinParagraph: false
+  highlight:
+    noClasses: false
+
+outputs:
+  home: [HTML, RSS, markdown, LLMS]
+  page: [HTML, markdown]
+  section: [HTML, RSS, print, markdown]
+
+params:
+  offline_search: true
+  copyright:
+    authors: ogexplain-analyzer contributors
+  github_repo: https://github.com/c2j/ogexplain-analyzer
+  github_branch: main
+  github_subdir: docs
+  ui:
+    dark_mode: true
+    section_index: cards
+    sidebar_menu_foldable: true
+    backlinks: true
+
+module:
+  imports:
+    - path: github.com/pgsty/oink
