@@ -1,5 +1,7 @@
 # ogexplain-analyzer
 
+📄 文档站点：https://c2j.github.io/ogexplain-analyzer/（含离线包 ogexplain-analyzer-docs-offline.zip 下载）
+
 [English](README.md) | [中文](README.zh-CN.md)
 
 OpenGauss/GaussDB `EXPLAIN` / `EXPLAIN ANALYZE` 输出解析与性能诊断工具。解析 TEXT 格式执行计划，运行 25 条诊断规则（包含下推、向量化、流式计算、隐式类型转换等 OpenGauss 专项检查），输出诊断发现与参数化优化建议。包含基于 metamorphosis 的闭环 SQL 优化管道 —— `EXPLAIN → 诊断 → 重写 → 验证 → 重新 EXPLAIN → 收敛`。

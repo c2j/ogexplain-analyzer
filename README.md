@@ -1,5 +1,7 @@
 # ogexplain-analyzer
 
+📄 Documentation: https://c2j.github.io/ogexplain-analyzer/
+
 [English](README.md) | [中文](README.zh-CN.md)
 
 OpenGauss/GaussDB `EXPLAIN` / `EXPLAIN ANALYZE` output parser and performance diagnostics tool. Parses TEXT-format execution plans, runs 25 diagnostic rules (OpenGauss-specific checks for pushdown, vectorization, streaming, implicit type coercion, and more), and outputs actionable findings with parameterized optimization suggestions. Includes a closed-loop SQL optimization pipeline powered by metamorphosis — `EXPLAIN → diagnose → rewrite → verify → re-EXPLAIN → converge`.
